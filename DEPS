@@ -4,10 +4,11 @@ vars = {
   'abseil_git':  'https://github.com/abseil',
   'google_git':  'https://github.com/google',
   'khronos_git': 'https://github.com/KhronosGroup',
+  'congcq_git': 'https://github.com/congcq',
 
   'abseil_revision': '1315c900e1ddbb08a23e06eeb9a06450052ccb5e',
   'effcee_revision': '08da24ec245a274fea3a128ba50068f163390565',
-  'glslang_revision': '09c541ee5b22bbac307987b50d86ec2b4f683d75',
+  'glslang_revision': '0e2dd9e961adce7b9e343723af908d4c26e0217a',
   'googletest_revision': '1d17ea141d2c11b8917d2c7d029f1c4e2b9769b2',
   're2_revision': '4a8cee3dd3c3d81b6fe8b867811e193d5819df07',
   'spirv_headers_revision': '465055f6c9128772e20082e893d974146acf7a02',
@@ -24,7 +25,7 @@ deps = {
   'third_party/googletest': Var('google_git') + '/googletest.git@' +
       Var('googletest_revision'),
 
-  'third_party/glslang': Var('khronos_git') + '/glslang.git@' +
+  'third_party/glslang': Var('congcq_git') + '/glslang.git@' +
       Var('glslang_revision'),
 
   'third_party/re2': Var('google_git') + '/re2.git@' +
